@@ -8,10 +8,10 @@
  *                 (the wa.me format). Example: "93700123456".
  */
 export const contact = {
-  whatsappNumber: '+93770919175',
-  whatsappDisplay: '+93770919175',
+  whatsappNumber: '+93 77 091 9175',
+  whatsappDisplay: '+93 77 091 9175',
   email: 'info@example.com',
-  phone: '0093770919175',
+  phone: '0093 77 091 9175',
   /** Set to false once the real details above have been entered. */
   isPlaceholder: true,
 } as const;
