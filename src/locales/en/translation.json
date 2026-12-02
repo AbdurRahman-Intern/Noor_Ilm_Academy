@@ -1,0 +1,559 @@
+{
+  "brand": {
+    "name": "Nur Al-Ilm Academy",
+    "tagline": "Online Islamic Education",
+    "description": "An online academy for Quran, Arabic and the Islamic sciences, with structured classes and dedicated teachers."
+  },
+  "common": {
+    "learnMore": "Learn More",
+    "enrollNow": "Enroll Now",
+    "exploreCourses": "Explore Courses",
+    "contactUs": "Contact Us",
+    "contactWhatsApp": "Contact Us on WhatsApp",
+    "whatsapp": "WhatsApp",
+    "viewAllCourses": "View All Courses",
+    "viewAllTeachers": "View All Teachers",
+    "viewProfile": "View Profile",
+    "backToCourses": "Back to courses",
+    "backToTeachers": "Back to teachers",
+    "sampleProfile": "Sample profile",
+    "sampleTestimonial": "Sample testimonial",
+    "loading": "Loading…",
+    "errorTitle": "Something went wrong",
+    "errorText": "We could not load this content. Please try again.",
+    "retry": "Try again",
+    "skipToContent": "Skip to main content",
+    "level": "Level",
+    "subjects": "Subjects",
+    "languages": "Languages",
+    "experienceYears": "Experience: {{years}} years",
+    "goHome": "Back to home"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "courses": "Courses",
+    "teachers": "Teachers",
+    "method": "Learning Method",
+    "contact": "Contact",
+    "enroll": "Enroll Now",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "language": "Language",
+    "main": "Main navigation"
+  },
+  "levels": {
+    "all": "All levels",
+    "beginner": "Beginner",
+    "intermediate": "Intermediate",
+    "advanced": "Advanced"
+  },
+  "categories": {
+    "all": "All subjects",
+    "quran": "Quran",
+    "arabic": "Arabic",
+    "arabicGrammar": "Sarf and Nahw",
+    "islamicStudies": "Islamic Studies"
+  },
+  "whatsapp": {
+    "general": "Assalamu Alaikum. I would like more information about your online Islamic courses.",
+    "course": "Assalamu Alaikum. I am interested in enrolling in the {{course}} course. Could you please provide more information?",
+    "teacher": "Assalamu Alaikum. I would like to learn with {{teacher}}. Could you please provide more information?",
+    "form": "Assalamu Alaikum. My name is {{name}}. I am interested in: {{course}}. Preferred language: {{language}}."
+  },
+  "seo": {
+    "home": {
+      "title": "Online Quran, Arabic and Islamic Studies",
+      "description": "Learn Quran, Tajweed, Arabic, Sarf, Nahw and Islamic studies through structured online classes with dedicated teachers."
+    },
+    "about": {
+      "title": "About the Academy",
+      "description": "Learn about our mission, teaching approach and commitment to accessible Islamic education."
+    },
+    "courses": {
+      "title": "Courses",
+      "description": "Browse Quran, Arabic, Sarf, Nahw, Fiqh, Hadith, Aqeedah and Seerah courses for every level."
+    },
+    "teachers": {
+      "title": "Teachers",
+      "description": "Meet the teachers who guide students in Quran, Arabic and Islamic studies."
+    },
+    "contact": {
+      "title": "Contact and Enrollment",
+      "description": "Contact the academy on WhatsApp, by email or through the form to ask about courses and schedules."
+    },
+    "notFound": {
+      "title": "Page not found",
+      "description": "The page you are looking for could not be found."
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Online Islamic Academy",
+      "title": "Learn the Quran and Islamic Sciences with Knowledge, Guidance, and Excellence.",
+      "description": "Explore Quran, Arabic language, Sarf, Nahw, Fiqh, and other Islamic sciences through structured online classes with dedicated teachers.",
+      "primary": "Explore Courses",
+      "secondary": "Contact Us",
+      "whatsapp": "Chat on WhatsApp",
+      "point1": "Live classes on Zoom",
+      "point2": "Flexible schedules",
+      "point3": "Five website languages",
+      "chipZoom": "Online classes via Zoom",
+      "imageAlt": "Illustration of an open book on a wooden stand beneath an arch, beside a stack of books"
+    },
+    "intro": {
+      "eyebrow": "About the Academy",
+      "title": "Structured Islamic education, accessible from anywhere",
+      "text": "The academy teaches Quran, Arabic and the Islamic sciences online, with the aim of making well-organised Islamic education accessible wherever students live.",
+      "points": {
+        "teach": {
+          "title": "What we teach",
+          "text": "Quran and Tajweed, Hifz, Arabic, Sarf, Nahw, Fiqh, Hadith, Aqeedah and Seerah."
+        },
+        "who": {
+          "title": "Who it is for",
+          "text": "Students of different ages and levels, from complete beginners to those continuing their studies."
+        },
+        "how": {
+          "title": "How classes work",
+          "text": "Classes are held online through Zoom, at times agreed between the student and the teacher."
+        },
+        "commitment": {
+          "title": "Our commitment",
+          "text": "Clear structure, respectful teaching and a calm learning environment for every student."
+        }
+      },
+      "cta": "Learn more about us",
+      "imageAlt": "Illustration of a laptop showing an arch window beside a stack of books"
+    },
+    "courses": {
+      "eyebrow": "Our Courses",
+      "title": "Courses for every stage of learning",
+      "subtitle": "From reading the Quran to the Islamic sciences, choose the path that suits you."
+    },
+    "why": {
+      "eyebrow": "Why the Academy",
+      "title": "Why choose our academy?",
+      "subtitle": "A calm, organised and flexible way to study Islam online.",
+      "items": {
+        "structured": { "title": "Structured learning", "text": "Clear levels and step-by-step progress in every subject." },
+        "online": { "title": "Online from anywhere", "text": "Join live classes from home on a phone, tablet or computer." },
+        "teachers": { "title": "Dedicated teachers", "text": "Teachers who guide students patiently and with respect." },
+        "flexible": { "title": "Flexible schedules", "text": "Class times are arranged between you and your teacher." },
+        "languages": { "title": "Multiple languages", "text": "The website is available in Dari, Pashto, Arabic, Urdu and English." },
+        "oneplace": { "title": "One learning environment", "text": "Quran and the Islamic sciences together in one academy." }
+      }
+    },
+    "process": {
+      "eyebrow": "How It Works",
+      "title": "Your learning journey in four steps",
+      "subtitle": "Getting started is simple.",
+      "stepLabel": "Step {{number}}",
+      "steps": {
+        "explore": { "title": "Explore courses", "text": "Browse the available courses and levels." },
+        "contact": { "title": "Contact the academy", "text": "Reach out and choose a suitable course." },
+        "schedule": { "title": "Arrange your schedule", "text": "Agree on class times with your teacher." },
+        "zoom": { "title": "Attend on Zoom", "text": "Join your online classes through Zoom." }
+      }
+    },
+    "teachers": {
+      "eyebrow": "Our Teachers",
+      "title": "Teachers who guide with care",
+      "subtitle": "Profiles of the teachers who lead our classes.",
+      "note": "The profiles shown here are sample content. Real teacher information will be added by the academy."
+    },
+    "method": {
+      "eyebrow": "Learning Method",
+      "title": "How online classes work",
+      "text": "Classes are taught live on Zoom. The academy helps you get started and stays in touch with you.",
+      "points": {
+        "zoom": "Classes are conducted on Zoom",
+        "links": "Meeting links are shared with you by the academy",
+        "whatsapp": "You can contact the academy on WhatsApp",
+        "schedule": "Class times are arranged with your teacher",
+        "materials": "Learning materials can be shared digitally"
+      },
+      "flowTitle": "From first message to first class",
+      "flow": {
+        "explore": "Explore the courses",
+        "inquire": "Send an enrollment inquiry",
+        "communicate": "The academy replies on WhatsApp or by email",
+        "schedule": "You and the teacher agree on a schedule",
+        "link": "The teacher shares a Zoom link",
+        "attend": "Attend your lesson on Zoom"
+      },
+      "zoomNote": "You can join from the Zoom app on a phone, tablet or computer."
+    },
+    "testimonials": {
+      "eyebrow": "Student Voices",
+      "title": "Student feedback",
+      "subtitle": "This section will show real feedback from our students.",
+      "note": "These are sample testimonials for layout only. They will be replaced with real student feedback."
+    },
+    "cta": {
+      "title": "Begin Your Journey of Islamic Knowledge Today.",
+      "text": "Contact the academy to choose a course and arrange your first class."
+    }
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Frequently asked questions",
+    "subtitle": "Quick answers to common questions.",
+    "items": {
+      "enroll": {
+        "q": "How can I enroll?",
+        "a": "Choose a course, then contact the academy through WhatsApp, email or the contact form. The academy will help you choose a suitable course and arrange your schedule."
+      },
+      "online": {
+        "q": "Are classes online?",
+        "a": "Yes. Classes are held online through Zoom, so you can join from anywhere."
+      },
+      "subjects": {
+        "q": "Which subjects are available?",
+        "a": "Quran and Tajweed, Quran memorization, Arabic, Sarf, Nahw, Fiqh, Hadith, Aqeedah and Seerah."
+      },
+      "beginners": {
+        "q": "Can beginners join?",
+        "a": "Yes. Most courses have a beginner level, and teachers start from your current level."
+      },
+      "languages": {
+        "q": "Which languages are supported?",
+        "a": "The website is available in Dari, Pashto, Arabic, Urdu and English. Ask the academy about the teaching language for your course."
+      },
+      "teacher": {
+        "q": "How do I contact a teacher?",
+        "a": "Contact the academy on WhatsApp or by email, and the academy will connect you with a suitable teacher."
+      },
+      "schedule": {
+        "q": "How are class schedules arranged?",
+        "a": "You and the teacher agree on class times that suit you. The teacher then shares the Zoom link."
+      },
+      "arabic": {
+        "q": "Do I need prior knowledge of Arabic?",
+        "a": "No. Beginners can start from the Arabic letters. Some courses, such as Sarf and Nahw, are easier if you can already read Arabic."
+      }
+    }
+  },
+  "footer": {
+    "quickLinks": "Quick links",
+    "courses": "Courses",
+    "contact": "Contact",
+    "rights": "© {{year}} {{name}}. All rights reserved."
+  },
+  "about": {
+    "hero": {
+      "eyebrow": "About Us",
+      "title": "Knowledge taught with structure, respect and care",
+      "text": "We are an online academy for Quran, Arabic and the Islamic sciences, built around clear learning paths and dedicated teachers."
+    },
+    "mission": {
+      "title": "Our mission",
+      "text": "To make well-organised Islamic education accessible to students everywhere, so that they can read the Quran correctly, understand Arabic and learn the Islamic sciences."
+    },
+    "vision": {
+      "title": "Our vision",
+      "text": "A welcoming online learning community where students grow in knowledge and good character."
+    },
+    "philosophy": {
+      "title": "Educational philosophy",
+      "text": "Learning works best when it is gradual, respectful and based on the student's needs. Understanding comes before speed, and good manners are part of knowledge."
+    },
+    "approach": {
+      "title": "Teaching approach",
+      "points": {
+        "p1": "Start from the student's current level",
+        "p2": "Teach step by step with regular review",
+        "p3": "Practise reading, writing and recitation in class",
+        "p4": "Keep a calm and respectful learning environment"
+      }
+    },
+    "teachers": {
+      "title": "Teachers and scholars",
+      "text": "Our teachers lead classes in Quran, Arabic and the Islamic sciences. Detailed profiles and qualifications are provided by the academy on the teachers page."
+    },
+    "commitment": {
+      "title": "Commitment to accessible education",
+      "text": "Online classes, flexible schedules and a multilingual website help students from different countries and backgrounds begin learning with ease."
+    },
+    "cta": {
+      "title": "Ready to start learning?",
+      "text": "Explore our courses or contact the academy to ask any question."
+    }
+  },
+  "courses": {
+    "title": "Our Courses",
+    "subtitle": "Find a course by subject or level and contact the academy to enroll.",
+    "searchLabel": "Search courses",
+    "searchPlaceholder": "Search by course name…",
+    "subjectFilter": "Subject",
+    "levelFilter": "Level",
+    "resultsLabel": "Results: {{total}}",
+    "emptyTitle": "No courses found",
+    "emptyText": "Try a different search or clear the filters.",
+    "reset": "Clear filters",
+    "sampleNote": "Course outlines are sample content and may be adjusted by the academy.",
+    "detail": {
+      "overview": "About this course",
+      "objectives": "What you will learn",
+      "topics": "Topics covered",
+      "glance": "Course at a glance",
+      "levels": "Suitable levels",
+      "prerequisites": "Prerequisites",
+      "method": "Learning method",
+      "methodText": "Live online classes on Zoom with a teacher.",
+      "duration": "Duration",
+      "durationText": "Flexible, agreed with your teacher.",
+      "taughtBy": "Teachers",
+      "related": "Related courses",
+      "notFoundTitle": "Course not found",
+      "notFoundText": "This course does not exist or may have been removed.",
+      "enrollWhatsApp": "Enroll on WhatsApp",
+      "enrollForm": "Use the contact form"
+    },
+    "items": {
+      "quranTajweed": {
+        "title": "Quran Reading and Tajweed",
+        "short": "Learn to read the Quran correctly with proper pronunciation and the rules of Tajweed.",
+        "description": "This course helps students read the Quran accurately and with confidence. Teachers begin from each student's current level, from the letters and basic reading to the rules of Tajweed and fluent recitation.",
+        "objectives": {
+          "o1": "Read the Quran correctly from the Arabic script",
+          "o2": "Pronounce letters from their proper points of articulation",
+          "o3": "Apply the core rules of Tajweed in recitation"
+        },
+        "topics": {
+          "t1": "Arabic letters and their sounds",
+          "t2": "Short and long vowels, sukoon and shaddah",
+          "t3": "Rules of Noon Sakinah and Meem Sakinah",
+          "t4": "Practice reading and recitation with correction"
+        },
+        "prerequisites": "No prior knowledge is needed for beginners."
+      },
+      "hifz": {
+        "title": "Quran Memorization (Hifz)",
+        "short": "Memorize the Quran step by step with regular revision and teacher guidance.",
+        "description": "A structured memorization programme where students memorize new portions, revise earlier ones and recite to their teacher. The pace is agreed with the teacher according to the student's ability and time.",
+        "objectives": {
+          "o1": "Memorize new portions of the Quran accurately",
+          "o2": "Build a regular revision routine",
+          "o3": "Recite from memory with correct Tajweed"
+        },
+        "topics": {
+          "t1": "Planning a memorization schedule",
+          "t2": "Listening, repeating and memorizing new portions",
+          "t3": "Revision of previous lessons",
+          "t4": "Recitation to the teacher with correction"
+        },
+        "prerequisites": "Students should be able to read the Quran. Basic Tajweed is recommended."
+      },
+      "arabic": {
+        "title": "Arabic Language",
+        "short": "Build a strong foundation in reading, writing, understanding and speaking Arabic.",
+        "description": "A practical Arabic course for students who want to read, write and understand Arabic. It covers vocabulary, basic grammar and conversation, with levels from complete beginner upward.",
+        "objectives": {
+          "o1": "Read and write the Arabic script",
+          "o2": "Build everyday and Islamic vocabulary",
+          "o3": "Understand and form simple Arabic sentences"
+        },
+        "topics": {
+          "t1": "Arabic alphabet, reading and writing",
+          "t2": "Essential vocabulary",
+          "t3": "Simple grammar and sentence patterns",
+          "t4": "Listening and basic conversation"
+        },
+        "prerequisites": "No prior knowledge of Arabic is required for the beginner level."
+      },
+      "sarf": {
+        "title": "Sarf (Arabic Morphology)",
+        "short": "Understand how Arabic words are formed, from roots and patterns to verb conjugation.",
+        "description": "Sarf explains how Arabic words are built and changed. Students learn roots, patterns and verb forms, and practise conjugation through exercises.",
+        "objectives": {
+          "o1": "Recognise roots and common word patterns",
+          "o2": "Conjugate verbs correctly",
+          "o3": "Understand the verb forms and their meanings"
+        },
+        "topics": {
+          "t1": "Roots and word patterns",
+          "t2": "Past, present and imperative verbs",
+          "t3": "Verb forms and derived nouns",
+          "t4": "Practical exercises in conjugation"
+        },
+        "prerequisites": "Being able to read Arabic is recommended."
+      },
+      "nahw": {
+        "title": "Nahw (Arabic Syntax)",
+        "short": "Learn Arabic grammar and sentence structure, and analyse sentences with confidence.",
+        "description": "Nahw teaches how Arabic sentences are constructed and how word endings change with grammatical role. Students progress from basic sentence types to practical grammatical analysis (i'raab).",
+        "objectives": {
+          "o1": "Understand how Arabic sentences are structured",
+          "o2": "Identify grammatical roles and word endings",
+          "o3": "Analyse sentences from texts step by step"
+        },
+        "topics": {
+          "t1": "Nouns, verbs and particles",
+          "t2": "Nominal and verbal sentences",
+          "t3": "Cases and word endings (i'raab)",
+          "t4": "Practical analysis of sentences"
+        },
+        "prerequisites": "Being able to read Arabic is recommended. Basic Sarf is helpful."
+      },
+      "fiqh": {
+        "title": "Fiqh (Islamic Jurisprudence)",
+        "short": "Learn the rulings of worship and daily life in a clear, step-by-step way.",
+        "description": "This course introduces the rulings of purification, prayer, fasting and other everyday matters, explained clearly and in order, with questions welcomed.",
+        "objectives": {
+          "o1": "Understand the essential rulings of worship",
+          "o2": "Apply these rulings in daily life",
+          "o3": "Learn how to study Islamic questions properly"
+        },
+        "topics": {
+          "t1": "Purification (Taharah)",
+          "t2": "Prayer (Salah)",
+          "t3": "Fasting and Zakat",
+          "t4": "Transactions and manners in daily life"
+        },
+        "prerequisites": "No prior knowledge is required for the beginner level."
+      },
+      "hadith": {
+        "title": "Hadith Studies",
+        "short": "Study selected Hadith of the Prophet (peace be upon him), their meanings and the lessons they teach.",
+        "description": "Students read and understand selected Hadith, learn the meanings of key terms, and see how the teachings apply to daily life. More advanced students can be introduced to the basics of Hadith terminology.",
+        "objectives": {
+          "o1": "Understand the meanings of selected Hadith",
+          "o2": "Learn the basic terms of the Hadith sciences",
+          "o3": "Connect the teachings of Hadith to daily life"
+        },
+        "topics": {
+          "t1": "Selected Hadith and their meanings",
+          "t2": "The importance of Hadith in Islam",
+          "t3": "Basic terminology of Hadith",
+          "t4": "Lessons and applications"
+        },
+        "prerequisites": "Basic Islamic knowledge is helpful."
+      },
+      "aqeedah": {
+        "title": "Aqeedah (Islamic Belief)",
+        "short": "Learn the foundations of Islamic belief clearly and with confidence.",
+        "description": "A clear introduction to the pillars of faith: belief in Allah, the angels, the books, the messengers, the Last Day and divine decree. Lessons are explained in simple language suited to the student's level.",
+        "objectives": {
+          "o1": "Understand the six pillars of faith",
+          "o2": "Strengthen sound belief through clear explanation",
+          "o3": "Answer common questions with knowledge"
+        },
+        "topics": {
+          "t1": "Belief in Allah",
+          "t2": "Belief in the angels and the books",
+          "t3": "Belief in the messengers and the Last Day",
+          "t4": "Divine decree (Qadar)"
+        },
+        "prerequisites": "No prior knowledge is required."
+      },
+      "seerah": {
+        "title": "Seerah (Life of the Prophet)",
+        "short": "Study the life of the Prophet Muhammad (peace be upon him) and learn from it.",
+        "description": "A chronological study of the Prophet's life, from his birth to the establishment of the first Muslim community, with lessons for character and daily life.",
+        "objectives": {
+          "o1": "Know the main events of the Prophet's life",
+          "o2": "Learn the lessons and character it teaches",
+          "o3": "Connect the Seerah to daily life today"
+        },
+        "topics": {
+          "t1": "Arabia before Islam and the Prophet's early life",
+          "t2": "The Makkan period",
+          "t3": "The Madinan period",
+          "t4": "Character and manners of the Prophet"
+        },
+        "prerequisites": "No prior knowledge is required."
+      }
+    }
+  },
+  "teachers": {
+    "title": "Our Teachers",
+    "subtitle": "Meet the teachers who lead our online classes.",
+    "sampleNote": "These profiles are sample content. Real teacher details will be provided by the academy.",
+    "about": "About",
+    "teaches": "Courses taught",
+    "messageTeacher": "Message on WhatsApp",
+    "notFoundTitle": "Teacher not found",
+    "notFoundText": "This teacher profile does not exist.",
+    "items": {
+      "t1": {
+        "name": "Ustadh Abdullah",
+        "role": "Quran and Tajweed teacher",
+        "bio": "Sample profile. This teacher focuses on helping students read the Quran with correct pronunciation and confidence."
+      },
+      "t2": {
+        "name": "Ustadha Maryam",
+        "role": "Arabic, Sarf and Nahw teacher",
+        "bio": "Sample profile. This teacher guides students from Arabic basics to grammar and morphology with practical exercises."
+      },
+      "t3": {
+        "name": "Ustadh Ibrahim",
+        "role": "Islamic Studies teacher",
+        "bio": "Sample profile. This teacher teaches Fiqh, Aqeedah, Hadith and Seerah in clear, simple language."
+      }
+    }
+  },
+  "testimonials": {
+    "items": {
+      "s1": {
+        "text": "The lessons are clear and calm, and the teacher is patient with beginners.",
+        "author": "Sample student",
+        "role": "Quran course"
+      },
+      "s2": {
+        "text": "Arranging the class time with the teacher was simple and flexible.",
+        "author": "Sample student",
+        "role": "Arabic course"
+      },
+      "s3": {
+        "text": "I can follow the lessons from home and ask questions whenever I need.",
+        "author": "Sample student",
+        "role": "Islamic studies course"
+      }
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Ask about courses, schedules or enrollment. We are happy to help.",
+    "whatsappTitle": "WhatsApp",
+    "whatsappText": "The fastest way to reach the academy.",
+    "emailTitle": "Email",
+    "emailText": "Write to us at any time.",
+    "phoneTitle": "Phone",
+    "phoneText": "Call the academy.",
+    "socialTitle": "Follow us",
+    "formTitle": "Send an enrollment inquiry",
+    "formIntro": "Fill in the form. WhatsApp will open with your message ready to send.",
+    "privacy": "Your details are not stored on this website. They are only placed in a WhatsApp message that you choose to send."
+  },
+  "form": {
+    "name": "Student name",
+    "namePlaceholder": "Your full name",
+    "course": "Preferred course",
+    "coursePlaceholder": "Choose a course",
+    "courseUndecided": "I am not sure yet",
+    "language": "Preferred language",
+    "message": "Message (optional)",
+    "messagePlaceholder": "Tell us about your level and preferred class times…",
+    "submit": "Send via WhatsApp",
+    "emailSubject": "Enrollment inquiry",
+    "openFailed": "We could not open WhatsApp automatically. Please use the button below.",
+    "success": {
+      "title": "WhatsApp is ready",
+      "text": "WhatsApp should have opened with your message. Please press send there to deliver it to the academy. Nothing is sent until you do.",
+      "open": "Open WhatsApp again",
+      "email": "Send by email instead",
+      "edit": "Edit my details"
+    },
+    "errors": {
+      "name": "Please enter your name (at least 2 characters).",
+      "course": "Please choose a course.",
+      "language": "Please choose a language.",
+      "messageLong": "The message is too long (maximum 600 characters)."
+    }
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "Sorry, we could not find the page you are looking for."
+  }
+}
